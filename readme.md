@@ -49,6 +49,9 @@ first-principles calculations.
 **PEROVOWL**
 **Corpus**
 
+**[Web Portfolio for Local Businesses](https://rxwhizz.github.io/portafolio-web-luis/)** · [repo](https://github.com/RxWhizz/portafolio-web-luis)  
+Simple, mobile-first websites for local shops in Mexico and Central America, with four live demos (hardware store, butcher shop, AC service, auto parts). Static HTML, CSS and JavaScript.
+
 
 
 <!-- Añade aquí tus otros repos (AI, Funs, distribucion-de-particulas-decorada) con una línea de descripción real de cada uno -->
