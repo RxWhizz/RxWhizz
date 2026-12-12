@@ -46,15 +46,17 @@ first-principles calculations.
 
 ### Featured Projects
 
-**PEROVOWL**
-**Corpus**
+**[PEROVOWL](https://github.com/RxWhizz/PEROVOWL)**  
+Active-learning discovery of ABX₃ halide perovskites for solar cells. Generates mixed compositions in batches, filters them through a three-tier cascade (Goldschmidt/octahedral physics rules, an ML bandgap surrogate with uncertainty, and MEGNet/M3GNet formation energies), runs cheap GPAW/ASE DFT on the survivors and retrains on the results. Promising candidates go to a 26-step characterisation workflow (relaxation, bands, DOS, spin-orbit, SCAN/r²SCAN, HSE06, phonons, effective masses, Shockley-Queisser limit). Includes a desktop monitor.
+
+**[Corpus](https://github.com/RxWhizz/Corpus)**  
+Desktop app (Electron + Python/OpenCV) for measuring nanoparticles in TEM images and curating them into annotation-ready datasets. Scale-bar calibration, shape presets for core-shell and decorated particles, watershed separation, a review basket and summary reports, all traceable to the calibration and settings used. Exports COCO and YOLO-seg with leakage-checked train/val/test splits. Works offline, no AI model required.
+
+**[revive-rocm-gfx803](https://github.com/RxWhizz/revive-rocm-gfx803)**  
+Reproducible Docker setup that brings AMD Polaris / gfx803 GPUs (RX 470–590, MI6, MI8) back to work for small FP32 AI workloads: ROCm 5.7.1, rocBLAS and PyTorch 2.2.2 rebuilt from source for gfx803. Validated on two RX 570s with PyTorch training, dual-GPU isolation, a 30-minute stress test with 0 NaN, and MACE inference and training.
 
 **[Web Portfolio for Local Businesses](https://rxwhizz.github.io/portafolio-web-luis/)** · [repo](https://github.com/RxWhizz/portafolio-web-luis)  
 Simple, mobile-first websites for local shops in Mexico and Central America, with four live demos (hardware store, butcher shop, AC service, auto parts). Static HTML, CSS and JavaScript.
-
-
-
-<!-- Añade aquí tus otros repos (AI, Funs, distribucion-de-particulas-decorada) con una línea de descripción real de cada uno -->
 
 ---
 
